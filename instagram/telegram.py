@@ -306,7 +306,7 @@ def ler(espera: int = 0) -> bool:
     upd = api("getUpdates", offset=cfg.get("offset", 0) + 1, timeout=espera, allowed_updates=["message", "callback_query"])
 
     def pedir(tipo: str, texto: str, quem: str, agora: str, post: str | None = None):
-        item = {"tipo": tipo, "texto": texto, "de": quem, "em": agora, "feito": False}
+        item = {"tipo": tipo, "texto": texto, "em": agora, "feito": False}   # sem nome: o repositório é público
         if post:
             item["post"] = post
             if post in por_id:
