@@ -995,5 +995,69 @@
    "texto": "Corre no feed para ver jogos para as férias.",
    "pergunta": "Qual jogo seu filho mais gosta?"
   }
+ },
+ {
+  "id": "016",
+  "formato": "carrossel",
+  "tema": "A importância da ficha de anamnese",
+  "slides": [
+   {
+    "modelo": "capa",
+    "selo": "Para pais e mães",
+    "titulo": "Por que a\n*anamnese*\né tão importante?",
+    "texto": "A primeira conversa já ajuda a entender como seu filho aprende."
+   },
+   {
+    "modelo": "texto",
+    "selo": "Você sabe o que é?",
+    "emoji": "📋",
+    "titulo": "A anamnese é a\n*história do seu filho*",
+    "caixa": "É uma ficha e uma conversa em que a família conta sobre a vida da criança: gestação, desenvolvimento, saúde, rotina, escola e o que preocupa hoje."
+   },
+   {
+    "modelo": "lista",
+    "selo": "Por que ela importa",
+    "titulo": "Ela me ajuda a...",
+    "icone": "♡",
+    "itens": [
+     "*Conhecer* a criança além da queixa escolar",
+     "Entender o *contexto* de vida e de aprendizagem",
+     "Perceber o que *facilita* e o que *trava*",
+     "*Planejar* o atendimento com mais cuidado"
+    ]
+   },
+   {
+    "modelo": "texto",
+    "selo": "Um lembrete",
+    "emoji": "🌱",
+    "titulo": "Ninguém conhece\nmelhor que *você*",
+    "caixa": "Pais e mães são a principal fonte de informação. Não existe resposta certa ou errada: quanto mais sincera a conversa, melhor o olhar sobre a criança. A anamnese não é diagnóstico."
+   },
+   {
+    "modelo": "cta",
+    "titulo": "Vamos conversar?",
+    "texto": "Atendimento com hora marcada\nem São Paulo — Zona Leste.",
+    "botao": "Agende pelo WhatsApp 💜"
+   }
+  ],
+  "legenda": "Antes de olhar para a dificuldade, eu quero conhecer a criança — e quem começa essa história é você 💜\n\nA anamnese é a ficha e a conversa inicial em que a família conta sobre a vida do filho: gestação, desenvolvimento, saúde, rotina, escola e o que está preocupando hoje.\n\nEla me ajuda a:\n1. Conhecer a criança além da queixa escolar\n2. Entender o contexto de vida e de aprendizagem\n3. Perceber o que facilita e o que trava\n4. Planejar o atendimento com mais cuidado\n\nNão existe resposta certa ou errada. Quanto mais sincera a conversa, melhor o olhar sobre a criança. A anamnese é um passo da avaliação e não é um diagnóstico.\n\n📲 Quer conversar sobre seu filho? Me chama no WhatsApp — link na bio.\n\nSalve este post e me conta nos comentários: o que você gostaria que a escola soubesse sobre seu filho?",
+  "hashtags": [
+   "psicopedagogia",
+   "anamnese",
+   "aprendizagem",
+   "maternidade",
+   "zonalestesp"
+  ],
+  "story": {
+   "selo": "Post novo",
+   "emoji": "📋",
+   "titulo": "Por que a\n*anamnese*\nimporta?",
+   "texto": "Corre no feed para ver como a primeira conversa ajuda.",
+   "pergunta": "O que você gostaria que soubessem sobre o seu filho?"
+  },
+  "status": "sugestao",
+  "pedido": "A importância sobre a ficha de anamnese",
+  "criado": "2026-12-09T18:51-03:00",
+  "enviada": true
  }
 ]
