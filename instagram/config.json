@@ -1,8 +1,10 @@
 {
  "esperando": {},
- "soltos": {},
+ "soltos": {
+  "bdb9c4e24482": "A importância sobre a ficha de anamnese"
+ },
  "menu": 2,
- "offset": 860630074,
+ "offset": 860630075,
  "disparados": {
   "004": "2026-11-24T20:00-03:00",
   "006": "2026-11-26T20:00-03:00"
