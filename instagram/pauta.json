@@ -1055,9 +1055,12 @@
    "texto": "Corre no feed para ver como a primeira conversa ajuda.",
    "pergunta": "O que você gostaria que soubessem sobre o seu filho?"
   },
-  "status": "sugestao",
+  "status": "aprovado",
   "pedido": "A importância sobre a ficha de anamnese",
   "criado": "2026-12-09T18:51-03:00",
-  "enviada": true
+  "enviada": true,
+  "data": "2026-12-10",
+  "hora": "10:00",
+  "semana": "2026-12-07"
  }
 ]
