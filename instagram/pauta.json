@@ -1062,5 +1062,81 @@
   "data": "2026-12-10",
   "hora": "10:00",
   "semana": "2026-12-07"
+ },
+ {
+  "id": "017",
+  "formato": "carrossel",
+  "tema": "Férias sem tela: ideias para o seu filho brincar e aprender",
+  "slides": [
+   {
+    "modelo": "capa",
+    "selo": "Férias chegando",
+    "titulo": "Férias sem tela?\n*Dá para planejar!*",
+    "texto": "Ideias simples para as crianças se divertirem e aprenderem brincando."
+   },
+   {
+    "modelo": "texto",
+    "selo": "Primeiro passo",
+    "emoji": "🗓️",
+    "titulo": "Uma rotina leve\nfaz *diferença*",
+    "caixa": "Sem aulas, o dia fica solto e a tela vira o caminho mais fácil. Combinar horários para acordar, brincar, comer e descansar ajuda a criança a se organizar."
+   },
+   {
+    "modelo": "lista",
+    "selo": "Para brincar",
+    "titulo": "Ideias que\n*aprendem brincando*",
+    "icone": "1",
+    "itens": [
+     "*Jogos de tabuleiro* e cartas em família",
+     "*Cozinhar juntos*: ler a receita e medir",
+     "*Caça ao tesouro* com pistas escritas",
+     "*Massinha*, desenho e *brinquedos de montar*"
+    ]
+   },
+   {
+    "modelo": "lista",
+    "selo": "Para o dia a dia",
+    "titulo": "Pequenos combinados",
+    "icone": "♡",
+    "itens": [
+     "Escolham *juntos* o tempo de tela do dia",
+     "Deixe uma *caixa de ideias* à vista",
+     "Reserve um *momento de leitura* por dia",
+     "Brinque *com ela* sempre que puder"
+    ]
+   },
+   {
+    "modelo": "texto",
+    "selo": "Lembre-se",
+    "emoji": "🌱",
+    "titulo": "Férias também\né *tempo de descanso*",
+    "caixa": "Não precisa preencher todas as horas. O tédio também faz a criança criar, imaginar e inventar suas próprias brincadeiras. O que vale é a presença e a leveza."
+   },
+   {
+    "modelo": "cta",
+    "titulo": "Quer ajuda com a rotina?",
+    "texto": "Vamos conversar sobre o jeito\nde aprender do seu filho.\nSão Paulo — Zona Leste.",
+    "botao": "Agende pelo WhatsApp 💜"
+   }
+  ],
+  "legenda": "As férias estão chegando — e você já pensou no que fazer para seu filho passar menos tempo nas telas? 💜\n\nSem a rotina da escola, é normal que o celular e a TV ocupem mais espaço. Um pouco de planejamento ajuda:\n\n🗓️ Combine uma rotina leve, com horários para acordar, brincar, comer e descansar\n🎲 Aposte em jogos de tabuleiro, cartas, massinha, desenho e brinquedos de montar\n🍪 Cozinhem juntos: ler a receita e medir os ingredientes também é aprender\n🔎 Faça uma caça ao tesouro com pistas escritas\n📚 Reserve um momento diário de leitura\n\nE lembre-se: férias também são tempo de descanso. Nem todo minuto precisa ser preenchido — o tédio ajuda a criança a imaginar e criar. O mais importante é brincar junto sempre que der.\n\n📲 Quer conversar sobre a rotina e o jeito de aprender do seu filho? Me chama no WhatsApp — link na bio.\n\nSalve este post para consultar nas férias e me conta nos comentários: qual brincadeira o seu filho mais gosta?",
+  "hashtags": [
+   "psicopedagogia",
+   "ferias",
+   "brincarbrincar",
+   "maternidade",
+   "zonalestesp"
+  ],
+  "story": {
+   "selo": "Post novo",
+   "emoji": "🎲",
+   "titulo": "Férias com\n*menos telas*",
+   "texto": "Corre no feed para ver ideias de brincadeiras para o seu filho.",
+   "pergunta": "O que você já planejou para as férias das crianças?"
+  },
+  "status": "sugestao",
+  "pedido": "Férias chegando \nTá planejando algo para que as crianças saiam das telas",
+  "criado": "2026-12-11T09:02-03:00",
+  "enviada": true
  }
 ]
