@@ -1157,8 +1157,8 @@
     "modelo": "texto",
     "selo": "Você sabia?",
     "emoji": "🧠",
-    "titulo": "Quem sente muito,\n*aprende com dificuldade*",
-    "caixa": "Quando a criança está ansiosa, frustrada ou com medo de errar, fica mais difícil se concentrar e participar. Emoção e aprendizagem andam juntas."
+    "titulo": "Sentir muito pode\n*atrapalhar o aprender*",
+    "caixa": "Ansiedade, frustração e medo de errar dificultam a concentração e a participação. Emoção e aprendizagem andam juntas."
    },
    {
     "modelo": "lista",
@@ -1168,29 +1168,21 @@
     "itens": [
      "A lição termina em *choro ou explosão*",
      "Ela tem *medo de errar* e prefere não tentar",
-     "Diz que *não quer ir* à escola",
-     "Fica *irritada ou retraída* com facilidade"
+     "Diz que *não quer ir* à escola"
     ]
    },
    {
     "modelo": "lista",
     "selo": "Como ajudar em casa",
-    "titulo": "Pequenos gestos que fazem diferença",
+    "titulo": "Pequenos gestos, grande diferença",
     "icone": "1",
     "itens": [
-     "*Nomeie* o que ela sente: \"você está frustrado?\"",
-     "*Acolha* antes de corrigir ou ensinar",
+     "*Nomeie* o que ela sente",
+     "*Acolha* antes de corrigir",
      "Mostre que *errar faz parte* de aprender",
-     "Reserve um *momento de conversa* no dia"
+     "Tenha um *momento de conversa* por dia"
     ],
-    "texto": "Sentir não é errado. Aprender a lidar com o que se sente é que se constrói."
-   },
-   {
-    "modelo": "texto",
-    "selo": "Importante",
-    "emoji": "🌱",
-    "titulo": "Cada criança tem\n*seu jeito de sentir*",
-    "caixa": "Um comportamento isolado não diz tudo. Se as dificuldades emocionais aparecem com frequência e atrapalham os estudos, uma conversa com profissionais ajuda a entender o que está acontecendo."
+    "texto": "Um sinal isolado não define nada. Cada criança tem seu jeito e seu tempo."
    },
    {
     "modelo": "cta",
@@ -1199,7 +1191,7 @@
     "botao": "Agende pelo WhatsApp 💜"
    }
   ],
-  "legenda": "Seu filho chora na hora da lição ou tem medo de errar? Talvez tenha emoção grande por trás 💜\n\nA criança não aprende só com a cabeça: o que ela sente na escola e em casa influencia a atenção, a motivação e a confiança para tentar.\n\nAlguns sinais que merecem um olhar atento:\n• Lição que termina em choro ou explosão\n• Medo de errar e de tentar\n• Resistência para ir à escola\n• Irritação ou retraimento frequentes\n\nO que pode ajudar em casa:\n1. Nomear o que ela sente\n2. Acolher antes de corrigir\n3. Mostrar que errar faz parte de aprender\n4. Ter um momento diário de conversa\n\nUm sinal isolado não define nada — cada criança tem seu jeito e seu tempo. Se esses comportamentos forem frequentes e atrapalharem os estudos, vale buscar orientação profissional.\n\n📲 Quer conversar sobre o seu filho? Me chama no WhatsApp — link na bio.\n\nSalve este post para lembrar e me conta nos comentários: como seu filho demonstra o que está sentindo?",
+  "legenda": "Seu filho chora na hora da lição ou tem medo de errar? Talvez tenha uma emoção grande por trás 💜\n\nA criança não aprende só com a cabeça: o que ela sente na escola e em casa influencia a atenção, a motivação e a confiança para tentar.\n\nAlguns sinais que merecem um olhar atento:\n• Lição que termina em choro ou explosão\n• Medo de errar e de tentar\n• Resistência para ir à escola\n\nO que pode ajudar em casa:\n1. Nomear o que ela sente\n2. Acolher antes de corrigir\n3. Mostrar que errar faz parte de aprender\n4. Ter um momento diário de conversa\n\nUm sinal isolado não define nada — cada criança tem seu jeito e seu tempo. Se esses comportamentos forem frequentes e atrapalharem os estudos, vale buscar orientação profissional.\n\n📲 Quer conversar sobre o seu filho? Me chama no WhatsApp — link na bio.\n\nSalve este post para lembrar e me conta nos comentários: como seu filho demonstra o que está sentindo?",
   "hashtags": [
    "psicopedagogia",
    "emocoesinfantis",
@@ -1215,8 +1207,8 @@
    "pergunta": "Como seu filho costuma demonstrar o que está sentindo?"
   },
   "status": "sugestao",
-  "pedido": "Emoções e a importância delas na vida da\nCriança",
-  "criado": "2026-12-11T22:37-03:00",
+  "pedido": "Gostaria que deixasse em forma de vídeo.",
+  "criado": "2026-12-11T22:40-03:00",
   "enviada": true
  }
 ]
