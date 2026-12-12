@@ -1141,5 +1141,80 @@
   "data": "2026-12-12",
   "hora": "10:00",
   "semana": "2026-12-07"
+ },
+ {
+  "id": "018",
+  "formato": "carrossel",
+  "tema": "Como ajudar a criança a lidar com as emoções",
+  "slides": [
+   {
+    "modelo": "capa",
+    "selo": "Para pais e mães",
+    "titulo": "Como ajudar seu\nfilho a lidar com\nas *emoções*",
+    "texto": "Na hora da lição, a frustração pode falar mais alto."
+   },
+   {
+    "modelo": "texto",
+    "selo": "Por que importa",
+    "emoji": "🧠",
+    "titulo": "Emoção forte\n*atrapalha* aprender",
+    "caixa": "Com raiva, ansiedade ou medo de errar, fica mais difícil se concentrar e lembrar do conteúdo. Acolher o que a criança sente também faz parte do aprender."
+   },
+   {
+    "modelo": "lista",
+    "selo": "Passo a passo",
+    "titulo": "Na hora da crise",
+    "icone": "1",
+    "itens": [
+     "*Respire* junto e mantenha a voz calma",
+     "*Nomeie* o que ela sente: \"vi que você ficou frustrado\"",
+     "*Acolha* antes de corrigir ou ensinar",
+     "Depois, *volte à tarefa* em partes pequenas"
+    ]
+   },
+   {
+    "modelo": "lista",
+    "selo": "Vale evitar",
+    "titulo": "Frases que fecham\na conversa",
+    "icone": "♡",
+    "itens": [
+     "*\"Isso não é nada\"*: a criança sente que não foi ouvida",
+     "*\"Para de chorar\"*: a emoção não some, só fica guardada",
+     "*\"Seu colega consegue\"*: comparar machuca a autoestima"
+    ]
+   },
+   {
+    "modelo": "texto",
+    "selo": "Importante",
+    "emoji": "🌱",
+    "titulo": "Sentir faz parte,\n*aprender a lidar* também",
+    "caixa": "Birra e frustração são comuns na infância. Se a emoção intensa aparece sempre nos estudos e pesa na rotina, vale conversar com profissionais para entender o que acontece."
+   },
+   {
+    "modelo": "cta",
+    "titulo": "Quer conversar?",
+    "texto": "Atendimento com hora marcada\nem São Paulo — Zona Leste.",
+    "botao": "Agende pelo WhatsApp 💜"
+   }
+  ],
+  "legenda": "Seu filho chora, grita ou trava na hora da lição? 💜\n\nMuitas vezes não é falta de vontade: é emoção grande demais para uma criança pequena administrar sozinha. E, quando a emoção toma conta, fica mais difícil aprender.\n\nO que pode ajudar na hora da crise:\n1. Respirar junto e manter a voz calma\n2. Nomear o que ela sente (\"vi que você ficou frustrado\")\n3. Acolher antes de corrigir ou ensinar\n4. Voltar à tarefa em partes pequenas\n\nE vale evitar frases como \"isso não é nada\", \"para de chorar\" ou comparações com os colegas. Elas fecham a conversa em vez de ajudar.\n\nBirra e frustração fazem parte da infância. Mas, se a emoção intensa aparece sempre ligada aos estudos e pesa na rotina, uma conversa com profissionais ajuda a entender o que está acontecendo.\n\n📲 Quer conversar sobre o seu filho? Me chama no WhatsApp — link na bio.\n\nSalve este post para lembrar na próxima lição e me conta nos comentários: o que mais tira seu filho do sério na hora de estudar?",
+  "hashtags": [
+   "psicopedagogia",
+   "emocoesinfantis",
+   "aprendizagem",
+   "maternidade",
+   "educacaoinfantil"
+  ],
+  "story": {
+   "selo": "Post novo",
+   "emoji": "💜",
+   "titulo": "Como ajudar seu\nfilho com as\n*emoções*",
+   "texto": "Corre no feed para ver o passo a passo para a hora da lição.",
+   "pergunta": "O que mais deixa seu filho frustrado na hora de estudar?"
+  },
+  "status": "sugestao",
+  "pedido": "Lidar comigo m as emoções",
+  "criado": "2026-12-11T22:42-03:00",
+  "enviada": true
  }
 ]
