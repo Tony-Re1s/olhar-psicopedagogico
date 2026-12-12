@@ -1282,7 +1282,7 @@
    "texto": "Corre no feed para ver o seu papel na hora da tarefa.",
    "pergunta": "Qual é o maior desafio na hora da lição aí na sua casa?"
   },
-  "status": "rascunho"
+  "status": "aguardando"
  },
  {
   "id": "020",
@@ -1356,7 +1356,7 @@
    "texto": "Corre no feed para entender quando é fase e quando vale observar mais.",
    "pergunta": "Qual conteúdo de matemática mais trava seu filho?"
   },
-  "status": "rascunho"
+  "status": "aguardando"
  },
  {
   "id": "021",
@@ -1419,6 +1419,6 @@
    "texto": "Corre no feed para ver como funciona o atendimento.",
    "pergunta": "O que você deseja para o seu filho na escola em 2027?"
   },
-  "status": "rascunho"
+  "status": "aguardando"
  }
 ]
