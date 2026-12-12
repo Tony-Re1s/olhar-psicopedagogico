@@ -1216,5 +1216,209 @@
   "pedido": "Lidar comigo m as emoções",
   "criado": "2026-12-11T22:42-03:00",
   "enviada": true
+ },
+ {
+  "id": "019",
+  "semana": "2026-12-14",
+  "data": "2026-12-14",
+  "formato": "carrossel",
+  "tema": "Lição de casa: como ajudar sem fazer pelo seu filho",
+  "slides": [
+   {
+    "modelo": "capa",
+    "selo": "Para pais e mães",
+    "titulo": "Ajudar na lição\nsem *fazer por ele*",
+    "texto": "Onde termina o apoio e começa a resposta pronta?"
+   },
+   {
+    "modelo": "texto",
+    "selo": "Por que importa",
+    "emoji": "✏️",
+    "titulo": "A lição mostra\no que *ainda falta*",
+    "caixa": "Quando o adulto faz junto demais, a tarefa volta perfeita, mas a escola deixa de ver onde a criança trava. O erro também é informação."
+   },
+   {
+    "modelo": "lista",
+    "selo": "Na prática",
+    "titulo": "Seu papel na lição",
+    "icone": "1",
+    "itens": [
+     "*Organize* o espaço e o horário",
+     "Pergunte *\"o que o enunciado pede?\"*",
+     "Dê *pistas*, não a resposta",
+     "Deixe *errar* e revisar depois"
+    ]
+   },
+   {
+    "modelo": "lista",
+    "selo": "Fique de olho",
+    "titulo": "Vale conversar\ncom a escola se...",
+    "icone": "♡",
+    "itens": [
+     "A lição *sempre* termina em choro",
+     "Ele *não consegue começar* sozinho",
+     "Leva *muito mais tempo* que o esperado"
+    ]
+   },
+   {
+    "modelo": "cta",
+    "titulo": "Quer conversar?",
+    "texto": "Atendimento com hora marcada\nem São Paulo — Zona Leste.",
+    "botao": "Agende pelo WhatsApp 💜"
+   }
+  ],
+  "legenda": "Você senta para ajudar na lição e, quando vê, já está fazendo a tarefa pelo seu filho? 💜\n\nAcontece em muitas casas. Mas a lição de casa tem um papel importante: mostrar para a escola o que a criança já consegue sozinha e onde ela ainda trava. Quando o adulto faz junto demais, a tarefa volta perfeita e essa informação se perde.\n\nComo ajudar sem fazer por ele:\n1. Organize o espaço e o horário\n2. Pergunte \"o que o enunciado está pedindo?\"\n3. Dê pistas, não a resposta pronta\n4. Deixe errar e revise depois, com calma\n\nSe a lição sempre termina em choro, se ele não consegue começar sozinho ou se demora muito mais que o esperado, vale conversar com a escola e entender o que está acontecendo.\n\n📲 Quer conversar sobre a rotina de estudos do seu filho? Me chama no WhatsApp — link na bio.\n\nSalve este post para a próxima lição e me conta nos comentários: qual matéria dá mais trabalho aí na sua casa?",
+  "hashtags": [
+   "psicopedagogia",
+   "licaodecasa",
+   "dicasparapais",
+   "aprendizagem",
+   "maternidade"
+  ],
+  "story": {
+   "selo": "Post novo",
+   "emoji": "✏️",
+   "titulo": "Ajudar na lição\nsem *fazer por ele*",
+   "texto": "Corre no feed para ver o seu papel na hora da tarefa.",
+   "pergunta": "Qual é o maior desafio na hora da lição aí na sua casa?"
+  },
+  "status": "rascunho"
+ },
+ {
+  "id": "020",
+  "semana": "2026-12-14",
+  "data": "2026-12-16",
+  "formato": "carrossel",
+  "tema": "Dificuldade com matemática: quando observar mais (e o que é discalculia)",
+  "slides": [
+   {
+    "modelo": "capa",
+    "selo": "Para pais e mães",
+    "titulo": "Seu filho\n*trava* na\nmatemática?",
+    "texto": "Nem toda dificuldade com números é um transtorno."
+   },
+   {
+    "modelo": "lista",
+    "selo": "Calma",
+    "titulo": "Pode ser só...",
+    "icone": "♡",
+    "itens": [
+     "*Falta de base* em um conteúdo anterior",
+     "*Medo de errar* e ansiedade na prova",
+     "Pouca *prática* no dia a dia",
+     "Um *ritmo* diferente para aprender"
+    ]
+   },
+   {
+    "modelo": "texto",
+    "selo": "Informação",
+    "emoji": "🔢",
+    "titulo": "O que é\n*discalculia?*",
+    "caixa": "É um transtorno específico da aprendizagem que afeta a compreensão e o uso dos números, mesmo com as outras áreas dentro do esperado."
+   },
+   {
+    "modelo": "lista",
+    "selo": "Fique de olho",
+    "titulo": "Sinais que pedem\num olhar atento",
+    "icone": "1",
+    "itens": [
+     "Contar nos dedos *muito além* da idade",
+     "Dificuldade *persistente* com fatos básicos",
+     "Confundir *dinheiro, horas* e medidas"
+    ]
+   },
+   {
+    "modelo": "texto",
+    "selo": "Importante",
+    "emoji": "🌱",
+    "titulo": "Um sinal sozinho\n*não é diagnóstico*",
+    "caixa": "O diagnóstico é feito por profissionais habilitados, com avaliação cuidadosa. Como psicopedagoga, eu olho para como a criança aprende e caminho junto com a família e a escola."
+   },
+   {
+    "modelo": "cta",
+    "titulo": "Vamos conversar?",
+    "texto": "Atendimento com hora marcada\nem São Paulo — Zona Leste.",
+    "botao": "Agende pelo WhatsApp 💜"
+   }
+  ],
+  "legenda": "Seu filho trava na matemática, chora na tabuada ou diz que \"não nasceu para os números\"? 💜\n\nAntes de tudo: nem toda dificuldade com matemática é um transtorno. Muitas vezes é falta de base em um conteúdo anterior, medo de errar, pouca prática no dia a dia ou simplesmente um ritmo diferente.\n\nTalvez você já tenha ouvido falar em discalculia. Ela é um transtorno específico da aprendizagem que afeta a compreensão e o uso dos números, mesmo quando as outras áreas estão dentro do esperado.\n\nAlguns sinais pedem um olhar mais atento quando aparecem juntos e duram:\n• Contar nos dedos muito além do esperado para a idade\n• Dificuldade persistente com fatos básicos, como somas simples\n• Confusão com dinheiro, horas e medidas\n\nLembre: um sinal sozinho não é diagnóstico. O diagnóstico é feito por profissionais habilitados, com avaliação cuidadosa. Como psicopedagoga, eu olho para como a criança aprende e caminho junto com a família e a escola.\n\nFonte: Grupo de Estudos e Pesquisa em Linguagem (GREPEL/USP) e manual DSM-5.\n\n📲 Quer conversar sobre seu filho? Me chama no WhatsApp — link na bio.\n\nSalve este post e me conta nos comentários: matemática é amor ou drama aí na sua casa?",
+  "hashtags": [
+   "psicopedagogia",
+   "discalculia",
+   "aprendizagem",
+   "matematica",
+   "dicasparapais"
+  ],
+  "story": {
+   "selo": "Post novo",
+   "emoji": "🔢",
+   "titulo": "Seu filho *trava*\nna matemática?",
+   "texto": "Corre no feed para entender quando é fase e quando vale observar mais.",
+   "pergunta": "Qual conteúdo de matemática mais trava seu filho?"
+  },
+  "status": "rascunho"
+ },
+ {
+  "id": "021",
+  "semana": "2026-12-14",
+  "data": "2026-12-18",
+  "formato": "carrossel",
+  "tema": "Começar 2027 com o pé direito: o acompanhamento psicopedagógico antes da volta às aulas",
+  "slides": [
+   {
+    "modelo": "capa",
+    "selo": "Planejando 2027",
+    "titulo": "Um ano novo\npara *aprender*\ncom mais leveza",
+    "texto": "O fim do ano é um bom momento para olhar com calma."
+   },
+   {
+    "modelo": "texto",
+    "selo": "Por que agora",
+    "emoji": "🗓️",
+    "titulo": "Sem a correria\n*da escola*",
+    "caixa": "Com menos provas e lições, sobra espaço para conversar, entender o que pesou neste ano e planejar o próximo com mais tranquilidade."
+   },
+   {
+    "modelo": "lista",
+    "selo": "Como eu trabalho",
+    "titulo": "No atendimento...",
+    "icone": "♡",
+    "itens": [
+     "*Escuto* a família e conheço a criança",
+     "Observo *como ela aprende* brincando",
+     "Conto *o que percebi* com clareza",
+     "Converso com a *escola*, se a família quiser"
+    ]
+   },
+   {
+    "modelo": "texto",
+    "selo": "Do meu jeito",
+    "emoji": "🌱",
+    "titulo": "No *ritmo*\nde cada criança",
+    "caixa": "Não existe fórmula pronta nem promessa de resultado rápido. Existe um olhar cuidadoso para cada criança e um caminho construído junto com a família."
+   },
+   {
+    "modelo": "cta",
+    "titulo": "Vamos planejar 2027?",
+    "texto": "Atendimento com hora marcada\nem São Paulo — Zona Leste.",
+    "botao": "Agende pelo WhatsApp 💜"
+   }
+  ],
+  "legenda": "Este ano foi pesado para o seu filho na escola? Que tal começar 2027 com um olhar mais cuidadoso? 💜\n\nO fim do ano, sem a correria de provas e lições, é um bom momento para conversar com calma, entender o que pesou e planejar o próximo ano com mais leveza.\n\nNo atendimento psicopedagógico, eu:\n• Escuto a família e conheço a criança além da queixa\n• Observo como ela aprende, com jogos e atividades\n• Conto com clareza o que percebi\n• Converso com a escola, se a família quiser\n\nNão existe fórmula pronta nem promessa de resultado rápido. Existe um olhar cuidadoso para cada criança, no ritmo dela, e um caminho construído junto com vocês.\n\nAtendo com hora marcada em São Paulo, na Zona Leste.\n\n📲 Quer conversar? Me chama no WhatsApp — link na bio.\n\nSalve este post e me conta nos comentários: o que você deseja para o seu filho na escola em 2027?",
+  "hashtags": [
+   "psicopedagogia",
+   "aprendizagem",
+   "zonalestesp",
+   "maternidade",
+   "dicasparapais"
+  ],
+  "story": {
+   "selo": "Post novo",
+   "emoji": "🗓️",
+   "titulo": "Começar 2027\ncom mais *leveza*",
+   "texto": "Corre no feed para ver como funciona o atendimento.",
+   "pergunta": "O que você deseja para o seu filho na escola em 2027?"
+  },
+  "status": "rascunho"
  }
 ]
