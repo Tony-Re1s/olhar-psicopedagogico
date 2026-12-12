@@ -1134,9 +1134,12 @@
    "texto": "Corre no feed para ver ideias de brincadeiras para o seu filho.",
    "pergunta": "O que você já planejou para as férias das crianças?"
   },
-  "status": "sugestao",
+  "status": "aprovado",
   "pedido": "Férias chegando \nTá planejando algo para que as crianças saiam das telas",
   "criado": "2026-12-11T09:02-03:00",
-  "enviada": true
+  "enviada": true,
+  "data": "2026-12-12",
+  "hora": "10:00",
+  "semana": "2026-12-07"
  }
 ]
