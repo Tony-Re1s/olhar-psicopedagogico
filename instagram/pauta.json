@@ -1482,7 +1482,7 @@
    "texto": "Corre no feed para ver quantas horas seu filho precisa.",
    "pergunta": "Como está a hora de dormir aí nas férias?"
   },
-  "status": "rascunho"
+  "status": "aguardando"
  },
  {
   "id": "023",
@@ -1552,7 +1552,7 @@
    "texto": "Corre no feed para separar o que é mito do que é verdade.",
    "pergunta": "Qual dúvida você tem sobre leitura e escrita?"
   },
-  "status": "rascunho"
+  "status": "aguardando"
  },
  {
   "id": "024",
@@ -1615,6 +1615,6 @@
    "texto": "Corre no feed para ver ideias de escrita em família.",
    "pergunta": "O que seu filho pediria numa cartinha este ano?"
   },
-  "status": "rascunho"
+  "status": "aguardando"
  }
 ]
