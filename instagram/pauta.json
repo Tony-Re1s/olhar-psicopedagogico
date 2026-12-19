@@ -1420,5 +1420,201 @@
    "pergunta": "O que você deseja para o seu filho na escola em 2027?"
   },
   "status": "aprovado"
+ },
+ {
+  "id": "022",
+  "semana": "2026-12-21",
+  "data": "2026-12-21",
+  "formato": "carrossel",
+  "tema": "Sono e aprendizagem: por que dormir bem ajuda seu filho a aprender (inclusive nas férias)",
+  "slides": [
+   {
+    "modelo": "capa",
+    "selo": "Para pais e mães",
+    "titulo": "Dormir bem\ntambém é\n*aprender*",
+    "texto": "O sono trabalha a favor da escola, até nas férias."
+   },
+   {
+    "modelo": "texto",
+    "selo": "Por que importa",
+    "emoji": "🌙",
+    "titulo": "O cérebro\n*organiza* o dia\nenquanto dorme",
+    "caixa": "É no sono que a memória se firma. Com sono de menos, ficam mais difíceis a atenção, a paciência e a vontade de aprender."
+   },
+   {
+    "modelo": "texto",
+    "selo": "Quanto dormir",
+    "emoji": "⏰",
+    "titulo": "De *6 a 12 anos*:\n9 a 12 horas por noite",
+    "caixa": "É a recomendação da Sociedade Brasileira de Pediatria. Para os menores, de 3 a 5 anos, são de 10 a 13 horas."
+   },
+   {
+    "modelo": "lista",
+    "selo": "Nas férias",
+    "titulo": "Pequenos cuidados",
+    "icone": "♡",
+    "itens": [
+     "Manter um *horário parecido* para dormir",
+     "*Desligar as telas* um tempo antes",
+     "Criar um *ritual calmo*: banho, história, abraço",
+     "Na volta às aulas, *ajustar aos poucos*"
+    ]
+   },
+   {
+    "modelo": "cta",
+    "titulo": "Quer conversar?",
+    "texto": "Atendimento com hora marcada\nem São Paulo — Zona Leste.",
+    "botao": "Agende pelo WhatsApp 💜"
+   }
+  ],
+  "legenda": "Seu filho anda cansado, irritado ou desatento na hora de estudar? Já reparou como ele está dormindo? 🌙\n\nO sono é parte do aprender: é dormindo que o cérebro organiza e guarda o que foi vivido no dia. Com sono de menos, ficam mais difíceis a atenção, a memória e até a paciência com a lição.\n\nQuanto dormir? A Sociedade Brasileira de Pediatria recomenda de 9 a 12 horas por noite para crianças de 6 a 12 anos, e de 10 a 13 horas para as de 3 a 5 anos.\n\nNas férias, a rotina fica mais solta (e tudo bem!). Alguns cuidados ajudam:\n• Manter um horário parecido para dormir\n• Desligar as telas um tempo antes de deitar\n• Criar um ritual calmo: banho, história, abraço\n• Perto da volta às aulas, ajustar o horário aos poucos\n\nSe o cansaço e a desatenção continuam mesmo com o sono em dia, vale conversar com profissionais para entender melhor o que está acontecendo.\n\nFonte: Sociedade Brasileira de Pediatria — documento Higiene do Sono.\n\n📲 Quer conversar sobre seu filho? Me chama no WhatsApp — link na bio.\n\nSalve este post e me conta nos comentários: que horas seu filho está dormindo nestas férias?",
+  "hashtags": [
+   "psicopedagogia",
+   "aprendizagem",
+   "sonoinfantil",
+   "maternidade",
+   "dicasparapais"
+  ],
+  "story": {
+   "selo": "Post novo",
+   "emoji": "🌙",
+   "titulo": "Dormir bem\ntambém é *aprender*",
+   "texto": "Corre no feed para ver quantas horas seu filho precisa.",
+   "pergunta": "Como está a hora de dormir aí nas férias?"
+  },
+  "status": "rascunho"
+ },
+ {
+  "id": "023",
+  "semana": "2026-12-21",
+  "data": "2026-12-23",
+  "formato": "carrossel",
+  "tema": "Dislexia: mitos e verdades",
+  "slides": [
+   {
+    "modelo": "capa",
+    "selo": "Mitos e verdades",
+    "titulo": "O que é\n(e o que *não é*)\n*dislexia*",
+    "texto": "Informação ajuda a olhar sem medo e sem rótulo."
+   },
+   {
+    "modelo": "lista",
+    "selo": "Mito",
+    "titulo": "\"Dislexia é...\"",
+    "icone": "✗",
+    "itens": [
+     "*Falta de inteligência*",
+     "*Preguiça* ou falta de esforço",
+     "Só *trocar letras* ao escrever",
+     "Culpa da *família* ou da escola"
+    ]
+   },
+   {
+    "modelo": "texto",
+    "selo": "Verdade",
+    "emoji": "📖",
+    "titulo": "Um jeito diferente\nde *processar a leitura*",
+    "caixa": "A dislexia é um transtorno específico da aprendizagem, de origem neurobiológica, que afeta a leitura e a escrita. Não tem relação com inteligência."
+   },
+   {
+    "modelo": "texto",
+    "selo": "Verdade",
+    "emoji": "🌱",
+    "titulo": "Trocar letras\n*nem sempre* é dislexia",
+    "caixa": "No início da alfabetização, trocas e inversões são comuns. Um sinal sozinho não é diagnóstico: o que pede atenção é a dificuldade que persiste."
+   },
+   {
+    "modelo": "texto",
+    "selo": "Importante",
+    "emoji": "🤝",
+    "titulo": "Quem faz\no *diagnóstico?*",
+    "caixa": "Uma equipe de profissionais habilitados, com avaliação cuidadosa. Como psicopedagoga, eu olho para como a criança aprende e caminho junto com a família e a escola."
+   },
+   {
+    "modelo": "cta",
+    "titulo": "Ficou com dúvida?",
+    "texto": "Atendimento com hora marcada\nem São Paulo — Zona Leste.",
+    "botao": "Agende pelo WhatsApp 💜"
+   }
+  ],
+  "legenda": "Seu filho troca letras ou lê com muito esforço e você já pensou em dislexia? Vamos separar mito de verdade. 💜\n\n❌ Mito: dislexia é falta de inteligência ou preguiça.\n✅ Verdade: é um transtorno específico da aprendizagem, de origem neurobiológica, que afeta a leitura e a escrita. Não tem relação com inteligência nem com falta de esforço.\n\n❌ Mito: toda criança que troca letras tem dislexia.\n✅ Verdade: no começo da alfabetização, trocas e inversões são comuns. O que pede um olhar mais atento é a dificuldade que persiste com o tempo, mesmo com bom ensino.\n\n❌ Mito: é culpa da família ou da escola.\n✅ Verdade: ninguém \"causa\" dislexia. Família e escola são parceiras importantes no apoio.\n\nLembre: um sinal sozinho não é diagnóstico. O diagnóstico é feito por uma equipe de profissionais habilitados, com avaliação cuidadosa. Como psicopedagoga, eu olho para como a criança aprende e caminho junto com a família e a escola.\n\nFontes: Grupo de Estudos e Pesquisa em Linguagem (GREPEL/USP) e Jornal da USP.\n\n📲 Ficou com dúvida? Me chama no WhatsApp — link na bio.\n\nSalve este post e me conta nos comentários: qual desses mitos você já ouviu?",
+  "hashtags": [
+   "psicopedagogia",
+   "dislexia",
+   "alfabetizacao",
+   "aprendizagem",
+   "dicasparapais"
+  ],
+  "story": {
+   "selo": "Post novo",
+   "emoji": "📖",
+   "titulo": "Dislexia:\n*mitos e verdades*",
+   "texto": "Corre no feed para separar o que é mito do que é verdade.",
+   "pergunta": "Qual dúvida você tem sobre leitura e escrita?"
+  },
+  "status": "rascunho"
+ },
+ {
+  "id": "024",
+  "semana": "2026-12-21",
+  "data": "2026-12-25",
+  "formato": "carrossel",
+  "tema": "Cartinha de Natal: a escrita com sentido em família",
+  "slides": [
+   {
+    "modelo": "capa",
+    "selo": "Feliz Natal",
+    "titulo": "A cartinha\nde Natal também\n*ensina a escrever*",
+    "texto": "Escrever fica mais gostoso quando tem um motivo."
+   },
+   {
+    "modelo": "texto",
+    "selo": "Por que funciona",
+    "emoji": "✉️",
+    "titulo": "Escrita\n*com sentido*",
+    "caixa": "Quando a criança escreve para alguém de verdade, ela pensa no que quer dizer, organiza as ideias e se esforça para ser entendida."
+   },
+   {
+    "modelo": "lista",
+    "selo": "Ideias para hoje",
+    "titulo": "Escrevam juntos...",
+    "icone": "♡",
+    "itens": [
+     "Um *bilhete de carinho* para alguém da família",
+     "A *lista de desejos* para 2027",
+     "Os *cartões* que vão com os presentes",
+     "As *lembranças* preferidas deste Natal"
+    ]
+   },
+   {
+    "modelo": "texto",
+    "selo": "Sem cobrança",
+    "emoji": "🎄",
+    "titulo": "Valorize\na *mensagem*",
+    "caixa": "Hoje não é dia de corrigir cada palavra. Se a criança ainda não escreve sozinha, ela pode ditar e você escreve. Ler em voz alta depois é um presente."
+   },
+   {
+    "modelo": "cta",
+    "titulo": "Feliz Natal! 🎄",
+    "texto": "Atendimento com hora marcada\nem São Paulo — Zona Leste.",
+    "botao": "Agende pelo WhatsApp 💜"
+   }
+  ],
+  "legenda": "Já pensou em transformar a cartinha de Natal num momento de aprender junto? 🎄💜\n\nEscrever fica muito mais gostoso quando tem um motivo de verdade. Ao escrever para alguém, a criança pensa no que quer dizer, organiza as ideias e se esforça para ser entendida.\n\nIdeias para fazer em família:\n• Um bilhete de carinho para alguém especial\n• A lista de desejos para 2027\n• Os cartões que acompanham os presentes\n• As lembranças preferidas deste Natal\n\nHoje não é dia de corrigir cada palavra: valorize a mensagem. Se a criança ainda não escreve sozinha, ela pode ditar e você escreve. Ler a cartinha em voz alta depois já é um presente.\n\nDesejo a vocês um Natal leve, com muita presença e carinho. 💜\n\n📲 Quer conversar sobre a escrita do seu filho? Me chama no WhatsApp — link na bio.\n\nSalve este post e me conta nos comentários: o que seu filho escreveria numa cartinha hoje?",
+  "hashtags": [
+   "psicopedagogia",
+   "alfabetizacao",
+   "natal",
+   "maternidade",
+   "dicasparapais"
+  ],
+  "story": {
+   "selo": "Feliz Natal",
+   "emoji": "🎄",
+   "titulo": "A cartinha de Natal\ntambém *ensina*",
+   "texto": "Corre no feed para ver ideias de escrita em família.",
+   "pergunta": "O que seu filho pediria numa cartinha este ano?"
+  },
+  "status": "rascunho"
  }
 ]
