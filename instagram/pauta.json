@@ -1616,5 +1616,69 @@
    "pergunta": "O que seu filho pediria numa cartinha este ano?"
   },
   "status": "aguardando"
+ },
+ {
+  "id": "025",
+  "formato": "carrossel",
+  "tema": "Testes de atenção: o que são e o que observar na criança",
+  "slides": [
+   {
+    "modelo": "capa",
+    "selo": "Para pais e mães",
+    "titulo": "Teste de atenção:\n*o que é de verdade?*",
+    "texto": "Entenda como a atenção da criança é observada, e o que testes da internet não mostram."
+   },
+   {
+    "modelo": "texto",
+    "selo": "Na prática",
+    "emoji": "🧩",
+    "titulo": "A atenção é observada\nem *vários momentos*",
+    "caixa": "Na avaliação psicopedagógica, a atenção é observada em jogos, leitura, escrita e conversas, e não em um teste único. Importa ver como a criança se organiza, persiste e retoma a tarefa."
+   },
+   {
+    "modelo": "lista",
+    "selo": "Em casa",
+    "titulo": "O que você pode observar",
+    "icone": "♡",
+    "itens": [
+     "Ela se distrai só na lição ou *em tudo*?",
+     "Consegue ficar um tempo no que *gosta*?",
+     "Precisa de *muitos lembretes* para começar?",
+     "Em que *horário* ela rende mais?"
+    ]
+   },
+   {
+    "modelo": "texto",
+    "selo": "Importante",
+    "emoji": "🌱",
+    "titulo": "Teste da internet\n*não é diagnóstico*",
+    "caixa": "Quizzes online não diagnosticam. A dificuldade de atenção pode ter várias causas, e diagnósticos como o de TDAH são feitos por profissionais, com avaliação completa. Um sinal sozinho não basta."
+   },
+   {
+    "modelo": "cta",
+    "titulo": "Quer entender melhor?",
+    "texto": "Me chama para conversar.\nAtendimento com hora marcada em São Paulo — Zona Leste.",
+    "botao": "Agende pelo WhatsApp 💜"
+   }
+  ],
+  "legenda": "Seu filho se distrai com tudo na hora da lição? Antes de se preocupar, vale entender como a atenção é observada 💜\n\nNão existe um \"teste de atenção\" único que dê a resposta. Na avaliação psicopedagógica, a atenção é observada em vários momentos: em jogos, na leitura, na escrita e na conversa, vendo como a criança se organiza, persiste e retoma a tarefa.\n\nEm casa, você pode reparar:\n1. A distração aparece só na lição ou em tudo?\n2. Ela consegue ficar um tempo no que gosta?\n3. Precisa de muitos lembretes para começar?\n4. Em que horário ela rende mais?\n\n⚠️ Testes e quizzes da internet não diagnosticam. A dificuldade de atenção pode ter várias causas, e o diagnóstico de condições como o TDAH é feito por profissionais de saúde, com avaliação completa. Um sinal sozinho não é diagnóstico.\n\n📲 Quer entender melhor como seu filho aprende? Me chama no WhatsApp — link na bio.\n\nSalve este post para lembrar e me conta nos comentários: em que momento do dia a atenção do seu filho rende mais?",
+  "hashtags": [
+   "psicopedagogia",
+   "atencao",
+   "dificuldadedeaprendizagem",
+   "maternidade",
+   "educacaoinfantil"
+  ],
+  "story": {
+   "selo": "Post novo",
+   "emoji": "🧩",
+   "titulo": "Teste de atenção:\n*o que é de verdade?*",
+   "texto": "Corre no feed para ver o que observar na rotina do seu filho.",
+   "pergunta": "Em que momento do dia seu filho mais se concentra?"
+  },
+  "status": "sugestao",
+  "pedido": "Faça para mim  testes de atenção",
+  "criado": "2026-12-19T22:07-03:00",
+  "enviada": true
  }
 ]
