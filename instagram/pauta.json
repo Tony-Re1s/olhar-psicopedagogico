@@ -1680,5 +1680,201 @@
   "pedido": "Faça para mim  testes de atenção",
   "criado": "2026-12-19T22:07-03:00",
   "enviada": true
+ },
+ {
+  "id": "026",
+  "semana": "2026-12-28",
+  "data": "2026-12-28",
+  "formato": "carrossel",
+  "tema": "Organização para 2027: como ajudar seu filho com material, agenda e mochila",
+  "slides": [
+   {
+    "modelo": "capa",
+    "selo": "Rotina de estudos",
+    "titulo": "Ano novo,\n*organização*\nnova",
+    "texto": "Pequenos combinados que ajudam seu filho a começar 2027 com mais autonomia."
+   },
+   {
+    "modelo": "texto",
+    "selo": "Por que importa",
+    "emoji": "🎒",
+    "titulo": "Organizar também\n*se aprende*",
+    "caixa": "Lembrar do material, anotar a lição e arrumar a mochila são habilidades que a criança desenvolve aos poucos, com apoio e prática em casa."
+   },
+   {
+    "modelo": "lista",
+    "selo": "Em casa",
+    "titulo": "Combinados simples",
+    "icone": "♡",
+    "itens": [
+     "Um *cantinho fixo* para estudar",
+     "Mochila arrumada *na noite anterior*",
+     "Um *checklist* colado na parede",
+     "*Agenda* olhada juntos no fim do dia"
+    ]
+   },
+   {
+    "modelo": "texto",
+    "selo": "Dica de ouro",
+    "emoji": "🌱",
+    "titulo": "Ajude, mas\n*não faça por ela*",
+    "caixa": "No começo, faça junto. Depois, só confira. Aos poucos, deixe que ela assuma. Esquecer às vezes faz parte do aprendizado."
+   },
+   {
+    "modelo": "cta",
+    "titulo": "Quer ajuda com a rotina?",
+    "texto": "Atendimento com hora marcada\nem São Paulo — Zona Leste.",
+    "botao": "Agende pelo WhatsApp 💜"
+   }
+  ],
+  "legenda": "Seu filho vive esquecendo o caderno, a lição ou o material em casa? Organização também se aprende — e o começo do ano é a hora ideal. 💜\n\nLembrar do material, anotar a tarefa e arrumar a mochila são habilidades que a criança desenvolve aos poucos, com apoio e prática.\n\nCombinados simples para testar em casa:\n• Um cantinho fixo para estudar, com o material à mão\n• Mochila arrumada na noite anterior, não na correria da manhã\n• Um checklist com desenhos ou palavras colado na parede\n• Agenda olhada juntos no fim do dia\n\nDica de ouro: no começo, faça junto. Depois, só confira. Aos poucos, deixe que ela assuma. Esquecer de vez em quando faz parte do aprendizado.\n\n📲 Se a desorganização está pesando nos estudos, me chama no WhatsApp — link na bio.\n\nSalve este post para montar o checklist e me conta nos comentários: qual desses combinados você já usa?",
+  "hashtags": [
+   "psicopedagogia",
+   "rotinadeestudos",
+   "dicasparapais",
+   "maternidade",
+   "aprendizagem"
+  ],
+  "story": {
+   "selo": "Post novo",
+   "emoji": "🎒",
+   "titulo": "Organização\n*também se aprende*",
+   "texto": "Corre no feed para ver os combinados.",
+   "pergunta": "O que seu filho mais esquece de levar para a escola?"
+  },
+  "status": "rascunho"
+ },
+ {
+  "id": "027",
+  "semana": "2026-12-28",
+  "data": "2026-12-30",
+  "formato": "carrossel",
+  "tema": "Parceria família–escola: um bilhete para a nova professora contando quem é seu filho",
+  "slides": [
+   {
+    "modelo": "capa",
+    "selo": "Família e escola",
+    "titulo": "Apresente\nseu filho à\n*nova professora*",
+    "texto": "Um bilhete simples pode abrir uma ótima parceria em 2027."
+   },
+   {
+    "modelo": "texto",
+    "selo": "Por que fazer",
+    "emoji": "✉️",
+    "titulo": "Ninguém conhece\nseu filho *como você*",
+    "caixa": "Nas primeiras semanas, a professora conhece muitas crianças ao mesmo tempo. Contar um pouco sobre o seu ajuda a acolher melhor desde o início."
+   },
+   {
+    "modelo": "lista",
+    "selo": "No bilhete",
+    "titulo": "O que contar",
+    "icone": "1",
+    "itens": [
+     "Do que ele *gosta* e no que vai bem",
+     "O que costuma ser *mais desafiador*",
+     "O que *acalma* quando ele fica nervoso",
+     "Como prefere que a escola *fale com você*"
+    ]
+   },
+   {
+    "modelo": "texto",
+    "selo": "Lembre",
+    "emoji": "🤝",
+    "titulo": "Tom de *parceria*,\nnão de cobrança",
+    "caixa": "Escreva de forma curta e positiva, mostrando que você quer caminhar junto. E combine de conversar de novo nas primeiras semanas."
+   },
+   {
+    "modelo": "cta",
+    "titulo": "Vamos conversar?",
+    "texto": "Atendimento com hora marcada\nem São Paulo — Zona Leste.",
+    "botao": "Agende pelo WhatsApp 💜"
+   }
+  ],
+  "legenda": "Ano novo, professora nova? Que tal apresentar seu filho para ela com um bilhete? 💜\n\nNas primeiras semanas, a professora conhece muitas crianças ao mesmo tempo. Ninguém conhece seu filho como você — e contar um pouco sobre ele ajuda a escola a acolher melhor desde o primeiro dia.\n\nNo bilhete, vale contar:\n1. Do que ele gosta e no que vai bem\n2. O que costuma ser mais desafiador\n3. O que acalma quando ele fica nervoso ou frustrado\n4. Como você prefere que a escola fale com você\n\nEscreva de forma curta e positiva, com tom de parceria, não de cobrança. E combine de conversar de novo nas primeiras semanas de aula.\n\n📲 Quer ajuda para pensar no que contar à escola? Me chama no WhatsApp — link na bio.\n\nSalve este post para a volta às aulas e me conta nos comentários: o que você contaria primeiro sobre o seu filho?",
+  "hashtags": [
+   "psicopedagogia",
+   "familiaeescola",
+   "voltaasaulas",
+   "dicasparapais",
+   "maternidade"
+  ],
+  "story": {
+   "selo": "Post novo",
+   "emoji": "✉️",
+   "titulo": "Um bilhete para\na *nova professora*",
+   "texto": "Corre no feed para ver o que contar.",
+   "pergunta": "O que você gostaria que a professora soubesse sobre o seu filho?"
+  },
+  "status": "rascunho"
+ },
+ {
+  "id": "028",
+  "semana": "2026-12-28",
+  "data": "2027-01-01",
+  "formato": "carrossel",
+  "tema": "TDAH: mitos e verdades",
+  "slides": [
+   {
+    "modelo": "capa",
+    "selo": "Mitos e verdades",
+    "titulo": "O que é\n(e o que *não é*)\n*TDAH*",
+    "texto": "Informação ajuda a olhar sem medo e sem rótulo."
+   },
+   {
+    "modelo": "lista",
+    "selo": "Mito",
+    "titulo": "\"TDAH é...\"",
+    "icone": "✗",
+    "itens": [
+     "*Falta de educação* ou de limites",
+     "Toda criança *agitada*",
+     "*Preguiça* ou falta de interesse",
+     "Algo que um *teste online* identifica"
+    ]
+   },
+   {
+    "modelo": "texto",
+    "selo": "Verdade",
+    "emoji": "🧠",
+    "titulo": "Uma condição\ndo *neurodesenvolvimento*",
+    "caixa": "O TDAH envolve desatenção, hiperatividade e impulsividade em um nível que atrapalha a vida da criança, em casa e na escola, por um tempo prolongado."
+   },
+   {
+    "modelo": "texto",
+    "selo": "Verdade",
+    "emoji": "🌱",
+    "titulo": "Agitação\n*nem sempre* é TDAH",
+    "caixa": "Sono ruim, ansiedade, mudanças na rotina ou dificuldades de aprendizagem também afetam a atenção. Um sinal sozinho não é diagnóstico."
+   },
+   {
+    "modelo": "texto",
+    "selo": "Importante",
+    "emoji": "🤝",
+    "titulo": "Quem faz\no *diagnóstico?*",
+    "caixa": "Médicos e profissionais de saúde habilitados, com avaliação clínica cuidadosa. Como psicopedagoga, eu olho para como a criança aprende e caminho junto com a família e a escola."
+   },
+   {
+    "modelo": "cta",
+    "titulo": "Ficou com dúvida?",
+    "texto": "Atendimento com hora marcada\nem São Paulo — Zona Leste.",
+    "botao": "Agende pelo WhatsApp 💜"
+   }
+  ],
+  "legenda": "Já disseram que seu filho \"deve ter TDAH\" só porque ele é agitado? Vamos separar mito de verdade. 💜\n\n❌ Mito: TDAH é falta de educação ou de limites.\n✅ Verdade: é uma condição do neurodesenvolvimento. Envolve desatenção, hiperatividade e impulsividade em um nível que atrapalha a vida da criança em mais de um ambiente, como em casa e na escola, por um tempo prolongado.\n\n❌ Mito: toda criança agitada tem TDAH.\n✅ Verdade: sono ruim, ansiedade, mudanças na rotina ou dificuldades de aprendizagem também afetam a atenção e o comportamento. Ser ativo faz parte da infância.\n\n❌ Mito: um teste da internet mostra se é TDAH.\n✅ Verdade: o diagnóstico é clínico, feito por médicos e profissionais de saúde habilitados, com avaliação cuidadosa e informações da família e da escola.\n\nLembre: um sinal sozinho não é diagnóstico. Como psicopedagoga, eu não faço diagnóstico de TDAH: eu olho para como a criança aprende e caminho junto com a família, a escola e os outros profissionais.\n\nFonte: Protocolo Clínico e Diretrizes Terapêuticas do TDAH — Ministério da Saúde (2022).\n\n📲 Ficou com dúvida? Me chama no WhatsApp — link na bio.\n\nSalve este post e me conta nos comentários: qual desses mitos você já ouviu?",
+  "hashtags": [
+   "psicopedagogia",
+   "tdah",
+   "aprendizagem",
+   "dicasparapais",
+   "maternidade"
+  ],
+  "story": {
+   "selo": "Post novo",
+   "emoji": "🧠",
+   "titulo": "TDAH:\n*mitos e verdades*",
+   "texto": "Corre no feed para separar o que é mito do que é verdade.",
+   "pergunta": "Qual dúvida você tem sobre atenção e aprendizagem?"
+  },
+  "status": "rascunho"
  }
 ]
