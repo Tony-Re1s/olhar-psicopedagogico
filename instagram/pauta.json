@@ -1676,10 +1676,13 @@
    "texto": "Corre no feed para ver o que observar na rotina do seu filho.",
    "pergunta": "Em que momento do dia seu filho mais se concentra?"
   },
-  "status": "sugestao",
+  "status": "aprovado",
   "pedido": "Faça para mim  testes de atenção",
   "criado": "2026-12-19T22:07-03:00",
-  "enviada": true
+  "enviada": true,
+  "data": "2026-12-28",
+  "hora": "12:00",
+  "semana": "2026-12-28"
  },
  {
   "id": "026",
