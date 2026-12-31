@@ -1879,5 +1879,67 @@
    "pergunta": "Qual dúvida você tem sobre atenção e aprendizagem?"
   },
   "status": "rascunho"
+ },
+ {
+  "id": "029",
+  "formato": "carrossel",
+  "tema": "Feliz 2027: votos de saúde e paz",
+  "slides": [
+   {
+    "modelo": "capa",
+    "selo": "Com carinho, Michelle",
+    "titulo": "Feliz\n*2027!*",
+    "texto": "Que o novo ano venha repleto de saúde e paz."
+   },
+   {
+    "modelo": "texto",
+    "selo": "Meu desejo",
+    "emoji": "🌿",
+    "titulo": "Saúde e paz\npara a sua *família*",
+    "caixa": "Que 2027 traga dias mais leves, com tempo para cuidar de quem você ama e para celebrar cada pequeno passo dos seus filhos."
+   },
+   {
+    "modelo": "lista",
+    "selo": "Para 2027",
+    "titulo": "Que não faltem...",
+    "icone": "♡",
+    "itens": [
+     "*Saúde* para a família toda",
+     "*Paz* em casa e na hora da lição",
+     "*Paciência* com o ritmo de cada criança",
+     "*Orgulho* de cada conquista, grande ou pequena"
+    ]
+   },
+   {
+    "modelo": "citacao",
+    "texto": "Cada criança tem o seu tempo. Que em 2027 a gente aprenda a *respeitar* e a *celebrar* esse caminho.",
+    "autor": "Michelle Reis"
+   },
+   {
+    "modelo": "cta",
+    "titulo": "Vamos juntos\nem 2027?",
+    "texto": "Atendimento com hora marcada\nem São Paulo — Zona Leste.",
+    "botao": "Agende pelo WhatsApp 💜"
+   }
+  ],
+  "legenda": "Que 2027 chegue com muita saúde e paz para você e para a sua família 💜\n\nObrigada por estar aqui e por cuidar com tanto carinho de quem aprende ao seu lado. Que o novo ano traga:\n✨ Saúde para todos em casa\n✨ Paz na rotina e na hora dos estudos\n✨ Paciência com o ritmo de cada criança\n✨ Orgulho de cada conquista, até das pequenas\n\nCada criança tem o seu tempo, e é um prazer acompanhar esse caminho junto com vocês.\n\n📲 Quer conversar sobre o aprendizado do seu filho em 2027? Me chama no WhatsApp — link na bio.\n\nSalve este post e me conta nos comentários: qual é o seu maior desejo para 2027?",
+  "hashtags": [
+   "psicopedagogia",
+   "feliz2027",
+   "anonovo",
+   "maternidade",
+   "aprendizagem"
+  ],
+  "story": {
+   "selo": "Pergunta da virada",
+   "emoji": "🎆",
+   "titulo": "Fogos de\n*artifício*",
+   "texto": "Para muitas crianças, o barulho forte da virada assusta. Conversar antes ajuda a deixá-las mais seguras.",
+   "pergunta": "Como seu filho costuma reagir aos fogos?"
+  },
+  "status": "sugestao",
+  "pedido": "Criar um post de  um feliz 2027\nRepleto de saúde e paz\n\nStories sobre soltar fogos de artifício",
+  "criado": "2026-12-31T19:35-03:00",
+  "enviada": true
  }
 ]
