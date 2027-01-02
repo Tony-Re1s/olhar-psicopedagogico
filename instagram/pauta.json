@@ -1745,7 +1745,7 @@
    "texto": "Corre no feed para ver os combinados.",
    "pergunta": "O que seu filho mais esquece de levar para a escola?"
   },
-  "status": "rascunho"
+  "status": "aguardando"
  },
  {
   "id": "027",
@@ -1808,7 +1808,7 @@
    "texto": "Corre no feed para ver o que contar.",
    "pergunta": "O que você gostaria que a professora soubesse sobre o seu filho?"
   },
-  "status": "rascunho"
+  "status": "aguardando"
  },
  {
   "id": "028",
@@ -1878,7 +1878,7 @@
    "texto": "Corre no feed para separar o que é mito do que é verdade.",
    "pergunta": "Qual dúvida você tem sobre atenção e aprendizagem?"
   },
-  "status": "rascunho"
+  "status": "aguardando"
  },
  {
   "id": "029",
@@ -2006,7 +2006,7 @@
    "texto": "Corre no feed para ver 4 jogos que preparam para a leitura.",
    "pergunta": "Qual brincadeira de palavras seu filho mais gosta?"
   },
-  "status": "rascunho"
+  "status": "aguardando"
  },
  {
   "id": "031",
@@ -2074,7 +2074,7 @@
    "texto": "Corre no feed para ver como acolher seu filho.",
    "pergunta": "Como seu filho está se sentindo com a volta às aulas?"
   },
-  "status": "rascunho"
+  "status": "aguardando"
  },
  {
   "id": "032",
@@ -2138,6 +2138,6 @@
    "texto": "Corre no feed para entender o papel de cada profissional.",
    "pergunta": "Que dúvida você tem sobre a aprendizagem do seu filho?"
   },
-  "status": "rascunho"
+  "status": "aguardando"
  }
 ]
