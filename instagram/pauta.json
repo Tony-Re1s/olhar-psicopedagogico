@@ -1944,5 +1944,200 @@
   "data": "2026-12-31",
   "hora": "20:00",
   "semana": "2026-12-28"
+ },
+ {
+  "id": "030",
+  "semana": "2027-01-04",
+  "data": "2027-01-04",
+  "formato": "carrossel",
+  "tema": "Brincar com os sons das palavras: jogos que preparam para a leitura",
+  "slides": [
+   {
+    "modelo": "capa",
+    "selo": "Alfabetização",
+    "titulo": "Brincar com\nos *sons*\ndas palavras",
+    "texto": "Jogos simples de férias que preparam para ler e escrever."
+   },
+   {
+    "modelo": "texto",
+    "selo": "Por que importa",
+    "emoji": "👂",
+    "titulo": "Antes de ler,\na criança *escuta*",
+    "caixa": "Perceber que as palavras têm sons, sílabas e rimas ajuda a criança a entender como a escrita funciona. Isso se treina brincando."
+   },
+   {
+    "modelo": "lista",
+    "selo": "Para brincar juntos",
+    "titulo": "Experimente...",
+    "icone": "♪",
+    "itens": [
+     "*Rimas*: o que rima com \"mão\"?",
+     "*Palmas* para cada sílaba do nome",
+     "*Adivinha*: começa com o som \"mmm\"…",
+     "*Troca-troca*: \"bala\" sem o \"ba\"?"
+    ]
+   },
+   {
+    "modelo": "texto",
+    "selo": "Do jeito leve",
+    "emoji": "🌱",
+    "titulo": "Sem cobrança,\n*com graça*",
+    "caixa": "Poucos minutos, no carro, no banho ou antes de dormir. Se virar obrigação, pare e tente outro dia. Errar faz parte da brincadeira."
+   },
+   {
+    "modelo": "cta",
+    "titulo": "Quer mais ideias?",
+    "texto": "Atendimento com hora marcada\nem São Paulo — Zona Leste.",
+    "botao": "Agende pelo WhatsApp 💜"
+   }
+  ],
+  "legenda": "Seu filho está começando a ler ou vai entrar no 1º ano? Dá para ajudar nas férias só brincando com os sons das palavras. 💜\n\nAntes de ler, a criança precisa perceber que as palavras têm sons, sílabas e rimas. Esse olhar para os sons ajuda muito na alfabetização, e se desenvolve brincando.\n\nIdeias para fazer juntos:\n• Rimas: o que rima com \"mão\"? (pão, chão, limão…)\n• Palmas: bater uma palma para cada sílaba do nome da família\n• Adivinha: \"estou pensando em algo que começa com o som mmm…\"\n• Troca-troca: como fica \"bala\" sem o \"ba\"?\n\nPoucos minutos já bastam: no carro, no banho, antes de dormir. Se virar obrigação, pare e tente outro dia. Errar faz parte da brincadeira.\n\nCada criança tem seu tempo. Se você tiver dúvidas sobre como seu filho está aprendendo a ler, vale conversar com a escola e com um profissional.\n\n📲 Quer mais ideias para o seu filho? Me chama no WhatsApp — link na bio.\n\nSalve este post para brincar nas férias e me conta nos comentários: qual dessas brincadeiras vocês vão testar primeiro?",
+  "hashtags": [
+   "psicopedagogia",
+   "alfabetizacao",
+   "aprendizagem",
+   "brincadeiras",
+   "dicasparapais"
+  ],
+  "story": {
+   "selo": "Post novo",
+   "emoji": "👂",
+   "titulo": "Brincar com\nos *sons*",
+   "texto": "Corre no feed para ver 4 jogos que preparam para a leitura.",
+   "pergunta": "Qual brincadeira de palavras seu filho mais gosta?"
+  },
+  "status": "rascunho"
+ },
+ {
+  "id": "031",
+  "semana": "2027-01-04",
+  "data": "2027-01-06",
+  "formato": "carrossel",
+  "tema": "Série nova, escola nova: como acolher o frio na barriga da volta às aulas",
+  "slides": [
+   {
+    "modelo": "capa",
+    "selo": "Emoções na escola",
+    "titulo": "Série nova,\n*frio na barriga*",
+    "texto": "Como acolher a ansiedade do seu filho antes da volta às aulas."
+   },
+   {
+    "modelo": "texto",
+    "selo": "É normal",
+    "emoji": "🫶",
+    "titulo": "Mudança\n*mexe com a gente*",
+    "caixa": "Professora nova, colegas novos, mais matérias. É natural a criança ficar insegura, mais quieta ou mais irritada nas semanas antes de voltar."
+   },
+   {
+    "modelo": "lista",
+    "selo": "Como ajudar",
+    "titulo": "Em casa, vale...",
+    "icone": "♡",
+    "itens": [
+     "*Ouvir* sem dizer \"não é nada\"",
+     "Contar *como vai ser* o primeiro dia",
+     "Voltar aos *horários* aos poucos",
+     "Lembrar de *algo que ela já superou*"
+    ]
+   },
+   {
+    "modelo": "citacao",
+    "texto": "\"Tudo bem ficar\nnervoso. *Estou*\n*aqui* do seu lado.\"",
+    "autor": "Uma frase que acolhe"
+   },
+   {
+    "modelo": "texto",
+    "selo": "Fique atento",
+    "emoji": "🌱",
+    "titulo": "Quando\n*conversar mais*",
+    "caixa": "Se o medo não passa com as semanas, atrapalha o sono ou faz a criança recusar a escola, converse com a escola e com um profissional."
+   },
+   {
+    "modelo": "cta",
+    "titulo": "Vamos conversar?",
+    "texto": "Atendimento com hora marcada\nem São Paulo — Zona Leste.",
+    "botao": "Agende pelo WhatsApp 💜"
+   }
+  ],
+  "legenda": "Seu filho anda mais quieto ou irritado quando o assunto é a volta às aulas? Pode ser frio na barriga. 💜\n\nSérie nova, professora nova, colegas novos, mais matérias. Mudanças mexem com qualquer pessoa, e com as crianças também. Insegurança, perguntas repetidas ou irritação nas semanas antes de voltar são reações comuns.\n\nComo ajudar em casa:\n• Ouvir de verdade, sem responder \"não é nada\"\n• Contar como vai ser o primeiro dia: horário, quem leva, quem busca\n• Voltar aos horários de sono e de refeição aos poucos\n• Lembrar de algo difícil que ela já superou\n\nUma frase simples ajuda muito: \"Tudo bem ficar nervoso. Estou aqui do seu lado.\"\n\nSe o medo não passa com as semanas, atrapalha o sono ou faz a criança recusar a escola, vale conversar com a escola e com um profissional.\n\n📲 Quer conversar sobre o seu filho? Me chama no WhatsApp — link na bio.\n\nSalve este post e me conta nos comentários: seu filho vai mudar de série ou de escola este ano?",
+  "hashtags": [
+   "psicopedagogia",
+   "voltaasaulas",
+   "maternidade",
+   "dicasparapais",
+   "aprendizagem"
+  ],
+  "story": {
+   "selo": "Post novo",
+   "emoji": "🫶",
+   "titulo": "Frio na barriga\nda *volta às aulas*",
+   "texto": "Corre no feed para ver como acolher seu filho.",
+   "pergunta": "Como seu filho está se sentindo com a volta às aulas?"
+  },
+  "status": "rascunho"
+ },
+ {
+  "id": "032",
+  "semana": "2027-01-04",
+  "data": "2027-01-08",
+  "formato": "carrossel",
+  "tema": "Psicopedagoga, psicóloga, fono: quem faz o quê na aprendizagem do seu filho",
+  "slides": [
+   {
+    "modelo": "capa",
+    "selo": "Tira-dúvidas",
+    "titulo": "Psicopedagoga,\npsicóloga, fono:\n*qual a diferença?*",
+    "texto": "Entenda com quem conversar sobre o seu filho.",
+    "tamanho": 96
+   },
+   {
+    "modelo": "texto",
+    "selo": "Psicopedagoga",
+    "emoji": "📚",
+    "titulo": "Olha para\n*como a criança aprende*",
+    "caixa": "Investiga o que facilita e o que atrapalha a aprendizagem e trabalha estratégias com a criança, a família e a escola."
+   },
+   {
+    "modelo": "lista",
+    "selo": "Outros profissionais",
+    "titulo": "Também podem ajudar...",
+    "icone": "♡",
+    "itens": [
+     "*Fono*: fala, linguagem, leitura e escrita",
+     "*Psicólogo*: emoções e comportamento",
+     "*Médico*: saúde e diagnóstico",
+     "*Escola*: o dia a dia em sala"
+    ]
+   },
+   {
+    "modelo": "texto",
+    "selo": "Juntos",
+    "emoji": "🤝",
+    "titulo": "Um olhar\n*em rede*",
+    "caixa": "Muitas vezes esses profissionais trabalham juntos. No meu atendimento, quando percebo que outro olhar pode ajudar, converso com a família sobre isso."
+   },
+   {
+    "modelo": "cta",
+    "titulo": "Ficou com dúvida?",
+    "texto": "Atendimento com hora marcada\nem São Paulo — Zona Leste.",
+    "botao": "Agende pelo WhatsApp 💜"
+   }
+  ],
+  "legenda": "Na hora de buscar ajuda para o seu filho, você fica em dúvida entre psicopedagoga, psicóloga ou fono? Essa dúvida é muito comum. 💜\n\nCada profissional tem um olhar diferente:\n\n📚 Psicopedagoga: olha para como a criança aprende. Investiga o que facilita e o que atrapalha a aprendizagem e trabalha estratégias com a criança, a família e a escola.\n\n🗣️ Fonoaudiólogo: cuida da fala, da linguagem e também de aspectos da leitura e da escrita.\n\n💭 Psicólogo: acompanha emoções, comportamento e relações.\n\n🩺 Médico (pediatra, neuropediatra, psiquiatra infantil): avalia a saúde e é quem faz diagnósticos médicos.\n\n🏫 Escola: conhece a criança no dia a dia e é parceira em todo o caminho.\n\nMuitas vezes esses profissionais trabalham juntos. No meu atendimento, quando percebo que outro olhar pode ajudar, converso com a família com clareza sobre isso.\n\nAtendo com hora marcada em São Paulo, na Zona Leste.\n\n📲 Ficou com dúvida sobre por onde começar? Me chama no WhatsApp — link na bio.\n\nSalve este post e me conta nos comentários: qual era a sua maior dúvida sobre esses profissionais?",
+  "hashtags": [
+   "psicopedagogia",
+   "aprendizagem",
+   "dicasparapais",
+   "maternidade",
+   "zonalestesp"
+  ],
+  "story": {
+   "selo": "Post novo",
+   "emoji": "🤝",
+   "titulo": "Qual a\n*diferença?*",
+   "texto": "Corre no feed para entender o papel de cada profissional.",
+   "pergunta": "Que dúvida você tem sobre a aprendizagem do seu filho?"
+  },
+  "status": "rascunho"
  }
 ]
