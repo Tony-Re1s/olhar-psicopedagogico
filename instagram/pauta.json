@@ -1482,7 +1482,7 @@
    "texto": "Corre no feed para ver quantas horas seu filho precisa.",
    "pergunta": "Como está a hora de dormir aí nas férias?"
   },
-  "status": "aguardando"
+  "status": "aprovado"
  },
  {
   "id": "023",
@@ -1552,7 +1552,7 @@
    "texto": "Corre no feed para separar o que é mito do que é verdade.",
    "pergunta": "Qual dúvida você tem sobre leitura e escrita?"
   },
-  "status": "aguardando"
+  "status": "aprovado"
  },
  {
   "id": "024",
@@ -1615,7 +1615,7 @@
    "texto": "Corre no feed para ver ideias de escrita em família.",
    "pergunta": "O que seu filho pediria numa cartinha este ano?"
   },
-  "status": "aguardando"
+  "status": "aprovado"
  },
  {
   "id": "025",
@@ -1745,7 +1745,7 @@
    "texto": "Corre no feed para ver os combinados.",
    "pergunta": "O que seu filho mais esquece de levar para a escola?"
   },
-  "status": "aguardando"
+  "status": "aprovado"
  },
  {
   "id": "027",
@@ -1808,7 +1808,7 @@
    "texto": "Corre no feed para ver o que contar.",
    "pergunta": "O que você gostaria que a professora soubesse sobre o seu filho?"
   },
-  "status": "aguardando"
+  "status": "aprovado"
  },
  {
   "id": "028",
@@ -1878,7 +1878,7 @@
    "texto": "Corre no feed para separar o que é mito do que é verdade.",
    "pergunta": "Qual dúvida você tem sobre atenção e aprendizagem?"
   },
-  "status": "aguardando"
+  "status": "aprovado"
  },
  {
   "id": "029",
@@ -2006,7 +2006,7 @@
    "texto": "Corre no feed para ver 4 jogos que preparam para a leitura.",
    "pergunta": "Qual brincadeira de palavras seu filho mais gosta?"
   },
-  "status": "aguardando"
+  "status": "aprovado"
  },
  {
   "id": "031",
@@ -2074,7 +2074,7 @@
    "texto": "Corre no feed para ver como acolher seu filho.",
    "pergunta": "Como seu filho está se sentindo com a volta às aulas?"
   },
-  "status": "aguardando"
+  "status": "aprovado"
  },
  {
   "id": "032",
@@ -2138,6 +2138,6 @@
    "texto": "Corre no feed para entender o papel de cada profissional.",
    "pergunta": "Que dúvida você tem sobre a aprendizagem do seu filho?"
   },
-  "status": "aguardando"
+  "status": "aprovado"
  }
 ]
